@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.db-journal
+*.db
+.pytest_cache/
+.DS_Store
+.ipynb_checkpoints/
